@@ -13,6 +13,7 @@ Adds a Java 17 command-line tool that synchronizes local Markdown source files i
 - `requirements.md`, `architecture.md`, `design-review.md`, `impl-plan.md` — capstone lifecycle artifacts.
 - `code-review.md` — structured implementation review and environment-limited checks.
 - `README.md`, `CHANGELOG.md`, `PR_DESCRIPTION.md` — run instructions, release notes, and this PR-ready summary.
+- `verification.md` — executable Maven and CLI evidence.
 
 ## Test Evidence
 
